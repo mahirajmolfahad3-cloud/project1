@@ -37,7 +37,7 @@ export default function SignupPage() {
                 <label className="text-sm text-slate-600">Full name</label>
                 <input
                     type="text"
-                    placeholder="John Doe"
+                    placeholder="type your name"
                     className="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 text-slate-900 outline-none focus:border-violet-500 transition"
                 />
                 </div>
@@ -46,7 +46,7 @@ export default function SignupPage() {
                 <label className="text-sm text-slate-600">Work email</label>
                 <input
                     type="email"
-                    placeholder="you@company.com"
+                    placeholder="example@google.com"
                     className="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 text-slate-900 outline-none focus:border-violet-500 transition"
                 />
                 </div>

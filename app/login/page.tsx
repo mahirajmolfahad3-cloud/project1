@@ -86,7 +86,7 @@ export default function LoginPage() {
                 <label className="text-sm text-slate-600">Email</label>
                 <input
                 className="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 outline-none focus:border-violet-500 transition"
-                placeholder="you@company.com"
+                placeholder="example@google.com"
                 />
 
                 <label className="text-sm text-slate-600 mt-5 block">Password</label>
